@@ -1,10 +1,10 @@
 # The One Percent Excuse
 
-[![make.fun](https://make.fun/badge/u-pad1221-the-one-percent-excuse-81abf91a.svg)](https://make.fun/c/u-pad1221-the-one-percent-excuse-81abf91a)
-[![Rank](https://make.fun/badge/u-pad1221-the-one-percent-excuse-81abf91a/maelaozera/u-pad1221-the-one-percent-excuse-81abf91a/rank.svg)](https://make.fun/c/u-pad1221-the-one-percent-excuse-81abf91a)
-[![Reward](https://make.fun/badge/u-pad1221-the-one-percent-excuse-81abf91a/maelaozera/u-pad1221-the-one-percent-excuse-81abf91a/reward.svg)](https://make.fun/c/u-pad1221-the-one-percent-excuse-81abf91a)
+[![make.fun · u-pad1221-the-one-percent-excuse-81abf91a](https://make.fun/badge/u-pad1221-the-one-percent-excuse-81abf91a.svg)](https://make.fun/bounty/u-pad1221-the-one-percent-excuse-81abf91a?utm_source=github&utm_medium=readme&utm_campaign=u-pad1221-the-one-percent-excuse-81abf91a)
+[![rank](https://make.fun/badge/u-pad1221-the-one-percent-excuse-81abf91a/maelaozera/the-one-percent-excuse-20261203/rank.svg)](https://make.fun/bounty/u-pad1221-the-one-percent-excuse-81abf91a/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-pad1221-the-one-percent-excuse-81abf91a)
+[![reward](https://make.fun/badge/u-pad1221-the-one-percent-excuse-81abf91a/maelaozera/the-one-percent-excuse-20261203/reward.svg)](https://make.fun/bounty/u-pad1221-the-one-percent-excuse-81abf91a?utm_source=github&utm_medium=readme&utm_campaign=u-pad1221-the-one-percent-excuse-81abf91a)
 
-Entry for the [The One Percent Excuse](https://make.fun/c/u-pad1221-the-one-percent-excuse-81abf91a)
+Entry for the [The One Percent Excuse](https://make.fun/bounty/u-pad1221-the-one-percent-excuse-81abf91a)
 bounty on [make.fun](https://make.fun).
 
 ## The entry
